@@ -1,0 +1,47 @@
+/* YOUNG V2 / ABOUT — approved centered layout. Scoped to homepage only. */
+.v2-home .v2-about {
+  background:#fff; color:#191919; padding:0;
+  min-height:calc(100vh - var(--header-offset));
+  min-height:calc(100svh - var(--header-offset));
+  display:grid; align-items:center;
+}
+.v2-about-inner {
+  width:min(100% - 128px, 1280px); margin:0 auto;
+  display:flex; flex-direction:column; align-items:center; text-align:center;
+  padding:clamp(42px,5.5vh,64px) 0 clamp(54px,7.5vh,88px);
+}
+.v2-about .v2-about-label {
+  font:400 clamp(14px,1.45vw,22px)/1.3 Arial,Helvetica,sans-serif;
+  color:#7e858b; letter-spacing:-.015em;
+}
+.v2-about #about-title {
+  color:#111; font:700 clamp(80px,10.4vw,164px)/.88 Arial,Helvetica,sans-serif;
+  letter-spacing:-.055em; margin:clamp(32px,4.7vh,55px) 0 0;
+  padding:0 .055em 0 0; border:0; font-style:normal;
+}
+.v2-about .v2-about-intro {
+  margin:clamp(30px,4.5vh,50px) 0 0; color:#191919;
+  font:400 clamp(17px,1.85vw,28px)/1.55 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  letter-spacing:-.035em; word-break:keep-all;
+}
+.v2-about-rule {display:block; width:108px;height:1px;background:var(--brand,#EF3D37);margin:clamp(32px,4.7vh,55px) auto 0;}
+.v2-ingredients {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  width:min(100%,960px); margin:clamp(26px,4vh,44px) auto 0; padding:0; list-style:none;
+}
+.v2-ingredients li {position:relative; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:5px;}
+.v2-ingredients li+li::before {content:'/'; position:absolute; left:0; top:58%; transform:translate(-50%,-50%);color:#92979b;font:400 30px/1 Arial,sans-serif;}
+.v2-ingredients img {width:clamp(95px,9.2vw,130px); height:auto; display:block; mix-blend-mode:multiply;}
+.v2-ingredients h3 {color:#111; font:500 clamp(17px,1.95vw,28px)/1.15 Arial,Helvetica,sans-serif; letter-spacing:-.045em; margin:0;}
+@media(max-width:900px){.v2-about-inner{width:calc(100% - 64px)}.v2-about #about-title{font-size:clamp(68px,12vw,120px)}.v2-ingredients h3{font-size:clamp(17px,2.6vw,24px)}}
+@media(max-width:600px){
+  .v2-about-inner{width:calc(100% - 40px);padding:54px 0 70px;}
+  .v2-about #about-title{font-size:clamp(52px,13.8vw,80px);margin-top:32px;}
+  .v2-about .v2-about-intro{font-size:16px;line-height:1.7;margin-top:30px;}
+  .v2-about-break{display:none;}
+  .v2-about-rule{margin-top:32px;width:64px;}
+  .v2-ingredients{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 0;margin-top:24px;width:min(100%,360px);}
+  .v2-ingredients li+li::before{display:none;}
+  .v2-ingredients li:nth-child(even)::before{display:block;font-size:22px;}
+  .v2-ingredients img{width:100px;}.v2-ingredients h3{font-size:18px;}
+}
