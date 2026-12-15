@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 350 550">
+  <!-- Generator: Adobe Illustrator 30.8.1, SVG Export Plug-In . SVG Version: 2.1.4 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #050505;
+      }
+
+      .st1 {
+        fill: url(#linear-gradient1);
+      }
+
+      .st2 {
+        fill: #c1c1c1;
+      }
+
+      .st3 {
+        fill: url(#linear-gradient);
+      }
+
+      .st4 {
+        fill: #fff;
+      }
+
+      .st5 {
+        fill: #f66;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="17.56" y1="369.99" x2="364.29" y2="369.99" gradientTransform="translate(-19.09 -41.17) rotate(-.64)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ba1e1e"/>
+      <stop offset=".54" stop-color="#ea2626"/>
+      <stop offset=".8" stop-color="#ef4742"/>
+      <stop offset=".87" stop-color="#ee423e"/>
+      <stop offset=".94" stop-color="#ec3634"/>
+      <stop offset="1" stop-color="#ea2626"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient1" x1="29.09" y1="152.43" x2="352.77" y2="152.43" gradientTransform="translate(-17.4 -43.31)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#680000"/>
+      <stop offset=".54" stop-color="#7f1414"/>
+      <stop offset=".78" stop-color="#9c2120"/>
+      <stop offset="1" stop-color="#7f1414"/>
+    </linearGradient>
+  </defs>
+  <path class="st3" d="M346.88,107.18l2.95,263.51c1.06,94.76-75.69,172.46-171.44,173.53-95.74,1.07-174.21-74.89-175.27-169.65L.17,111.05l346.71-3.88Z"/>
+  <ellipse class="st5" cx="173.52" cy="109.11" rx="173.37" ry="103.33" transform="translate(-1.21 1.95) rotate(-.64)"/>
+  <ellipse class="st1" cx="173.52" cy="109.11" rx="161.84" ry="96.46" transform="translate(-1.21 1.95) rotate(-.64)"/>
+  <rect class="st0" x="142.73" y="161.69" width="64.36" height="142.07" transform="translate(-2.59 1.97) rotate(-.64)"/>
+  <rect class="st2" x="102.23" y="210.09" width="38.42" height="86.09" transform="translate(-79.01 56.55) rotate(-19.93)"/>
+  <g>
+    <path class="st4" d="M156.59,212.05l-.08-6.83,28.27-.66c-.64-.12-1.55-.29-2.74-.51-1.18-.22-2.11-.41-2.76-.55l-22.85-4.57-.07-6.56,33.78,6.78.12,10.24-26.49.78,26.63,11.43.11,10.13-33.78-6.78-.07-6.56,22.85,4.57c.66.14,1.58.34,2.76.6,1.18.25,2.1.44,2.74.55l-28.42-12.05Z"/>
+    <path class="st4" d="M163.17,258.43l-6.07-1.21-.29-25.54,33.78,6.78.28,24.71-5.98-1.21-.2-17.83-7.17-1.43.18,16.37-5.87-1.19-.18-16.37-8.68-1.73.21,18.66Z"/>
+  </g>
+</svg>
